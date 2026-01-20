@@ -13,9 +13,7 @@
 &nbsp;
 [![Github Work Badge](https://img.shields.io/badge/-_-white?style=social&logo=GitHub&link=https://github.com/ashamin-tr/)](https://github.com/ashamin-tr/)
 </div>
-
 &nbsp;
-
 Engineer & maker. My passions are programming, electronics, 3D modeling and printing, and exploring novel tech — which all boil down to designing and building anything I can imagine.
 
 <!--
