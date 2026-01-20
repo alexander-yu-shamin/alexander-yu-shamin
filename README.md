@@ -8,7 +8,13 @@
 [![Gmail Badge](https://img.shields.io/badge/-_-white?style=social&logo=Gmail&link=mailto:alexander.yu.shamin@gmail.com)](mailto:alexander.yu.shamin@gmail.com)
 &nbsp;
 [![Telegram Badge](https://img.shields.io/badge/-_-white?style=social&logo=Telegram&link=https://t.me/alexander_yu_shamin)](https://t.me/alexander_yu_shamin)
+&nbsp;
+[![Reddit Badge](https://img.shields.io/badge/-_-white?style=social&logo=Reddit&link=https://www.reddit.com/user/alexander-yu-shamin/)](https://www.reddit.com/user/alexander-yu-shamin/)
+&nbsp;
+[![Github Work Badge](https://img.shields.io/badge/-_-white?style=social&logo=GitHub&link=https://github.com/ashamin-tr/)](https://github.com/ashamin-tr/)
 </div>
+
+&nbsp;
 
 Engineer & maker. My passions are programming, electronics, 3D modeling and printing, and exploring novel tech — which all boil down to designing and building anything I can imagine.
 
