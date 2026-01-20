@@ -1,4 +1,16 @@
-## Hi there 👋
+<div align="center">
+
+## Hi 👋 I am Alexander Shamin
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/alexander-yu-shamin/)
+&nbsp;
+[![Github Badge](https://img.shields.io/badge/-_-white?style=social&logo=GitHub&link=https://github.com/alexander-yu-shamin/)](https://github.com/alexander-yu-shamin/)
+&nbsp;
+[![Gmail Badge](https://img.shields.io/badge/-_-white?style=social&logo=Gmail&link=mailto:alexander.yu.shamin@gmail.com)](mailto:alexander.yu.shamin@gmail.com)
+&nbsp;
+[![Telegram Badge](https://img.shields.io/badge/-_-white?style=social&logo=Telegram&link=https://t.me/alexander_yu_shamin)](https://t.me/alexander_yu_shamin)
+</div>
+
+Engineer & maker. My passions are programming, electronics, 3D modeling and printing, and exploring novel tech — which all boil down to designing and building anything I can imagine.
 
 <!--
 **alexander-yu-shamin/alexander-yu-shamin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
